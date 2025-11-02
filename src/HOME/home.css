@@ -1,0 +1,83 @@
+
+.navbar{
+    background-color: #262626;
+    display: flex;
+}
+.navlogo{
+    color: white;
+    font-weight: bolder;
+    font-size: x-large;
+}
+.navlogo2{
+    color: white;
+    font-size: x-large;
+    font-weight: lighter;
+}
+.navbutton{
+    background-color: #82b440;
+    border-radius: 10%;
+    height: 40px;
+    border-color: antiquewhite;
+    font-weight: bold;
+    color: rgb(232, 228, 228);
+    display: flex;
+    align-items: center;
+    margin-left: 1280px;
+    margin-top: 20px;
+}
+.mainnav{
+    background-color: #141410;
+    display: flex;
+    
+}
+
+.lists{
+    display: flex;
+    align-items: center;
+}
+.compbutton{
+    color: transparent;
+    padding-left: 50px;
+
+}
+/* .alist{
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+} */
+
+.mainbody{
+    background-color: black;
+    color: white;  
+   
+    
+}
+.hrp{
+    width: 400px;
+    margin-right: 1050px;
+}
+.mainpara{
+    font-size: 2rem;
+    margin-left: 50px;
+   margin-top: 2px;
+}
+.mainhead{
+    color: #ccd6be;
+    font-size: 6rem;
+    margin-left: 50px;
+    
+}
+.deshead{
+    color: #6a9334;
+    font-size: 5rem;
+    margin-left: 50px;
+}
+marquee{
+    background-color: #82b440;
+    height: 70px;
+    font-weight: bolder;
+    font-size: x-large;
+    color: black;
+    display: flex;
+    align-items: center;
+}
